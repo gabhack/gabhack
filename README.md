@@ -25,7 +25,7 @@ Building **zero-lock-in AWS FinOps tools, Open-Core AI SaaS starters, MCP server
 ---
 
 ## Companion Books, Courses & Turnkey B2B Pilots
-- **Live 24/7 WhatsApp & Voice AI Employees (B2B):** [turingagentes.com](https://turingagentes.com/?utm_source=github&utm_medium=profile&utm_campaign=readme)
+- **Live 24/7 WhatsApp & Voice AI Employees (B2B):** [turingagentes.com](https://turingagentes.com/?utm_source=github&utm_medium=profile&utm_campaign=readme) · [Blog & Technical Guides (ES)](https://turingagentes.com/blog)
 - **Self-Hosted Pro Kits & CloudCert Lab Pro ($19.99–$99):** [gabbler407.gumroad.com](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=profile&utm_campaign=readme)
 - **Amazon Kindle & Paperback Certification Series (Kindle Unlimited $0):** [amazon.com/author/gabrieln](https://www.amazon.com/author/gabrieln)
 - **Hands-On Engineering Handbook — Building Production MCP Servers & Self-Hosted AI Agents (Python & n8n):** [amazon.com/dp/B0HTKF39YF](https://www.amazon.com/dp/B0HTKF39YF) (`$2.99` · Free on Kindle Unlimited)
