@@ -1,0 +1,30 @@
+# Gabriel Niño (TuringTec) — AWS Cloud Architecture, FinOps & Production AI Agents
+
+Building **zero-lock-in AWS FinOps tools, Open-Core AI SaaS starters, MCP servers, and multi-cloud certification simulators**.
+
+<p>
+  <a href="https://gabhack.github.io/cloudcert-lab/"><img src="https://img.shields.io/badge/CloudCert_Lab-2%2C860_Scenarios_(11_Certs)-0284c7?style=for-the-badge" alt="CloudCert Lab" /></a>
+  <a href="https://gabhack.github.io/aws-cloud-tools/"><img src="https://img.shields.io/badge/AWS_DevTools-12_Free_Calculators-6d28d9?style=for-the-badge" alt="AWS Cloud DevTools" /></a>
+  <a href="https://turingagentes.com/?utm_source=github&utm_medium=profile"><img src="https://img.shields.io/badge/Turing_Agentes-Live_B2B_AI_Employees-10b981?style=for-the-badge" alt="Turing Agentes" /></a>
+  <a href="https://gabbler407.gumroad.com/?utm_source=github&utm_medium=profile"><img src="https://img.shields.io/badge/Gumroad_Store-Pro_Kits_%2419.99+-f59e0b?style=for-the-badge" alt="Gumroad Store" /></a>
+</p>
+
+---
+
+## Active Open-Core & Free Developer Products
+
+| Project | What It Solves | Live Demo / Repo |
+| :--- | :--- | :--- |
+| **[CloudCert Lab](https://gabhack.github.io/cloudcert-lab/)** | Free & Pro practice exam simulator for **11 AWS, Azure & GCP 2026–2027 certs** (`DVA-C03`, `AIP-C01`, `AI-103`, `AI-901`, `SAA-C03`, `AIF-C01`, `GCP GenAI Leader`, etc.) | [Simulator](https://gabhack.github.io/cloudcert-lab/) · [Repo](https://github.com/gabhack/cloudcert-lab) · [Pro Vault ($19.99)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true) |
+| **[AWS Cloud & AI DevTools](https://gabhack.github.io/aws-cloud-tools/)** | **12 free browser-only AWS & LLM tools**: IAM Policy Auditor, Bedrock Token Cost Calc, EventBridge 6-Field Cron, Fargate Graviton, Lambda, S3, Aurora v2 vs RDS, VPC CIDR & Terraform FinOps Linter | [All 12 Tools](https://gabhack.github.io/aws-cloud-tools/) · [Repo](https://github.com/gabhack/aws-cloud-tools) |
+| **[AWS & AI FinOps Guard](https://github.com/gabhack/aws-finops-guard)** | Local, zero-credential Python CLI + stdio MCP Server + VS Code Extension detecting EBS, NAT Gateway, EIP, RDS & Bedrock token waste | [Repo](https://github.com/gabhack/aws-finops-guard) · [llms.txt](https://raw.githubusercontent.com/gabhack/aws-finops-guard/main/llms.txt) |
+| **[AWS AI SaaS Terraform Starter](https://github.com/gabhack/aws-ai-saas-terraform-starter)** | Open-Core FastAPI + Amazon Bedrock Converse (`cachePoint` Prompt Caching + Guardrails) + Terraform ECS Fargate ARM64 Graviton + GitHub Actions OIDC + `AGENTS.md` | [Repo](https://github.com/gabhack/aws-ai-saas-terraform-starter) · [AGENTS.md](https://raw.githubusercontent.com/gabhack/aws-ai-saas-terraform-starter/main/AGENTS.md) |
+| **[TuringTec Agent Studio](https://gabhack.github.io/turingtec-agent-studio/)** | Bilingual (EN + ES) B2B AI Agent sandboxes (Clinic WhatsApp Receptionist, Hardware RFQ Quoter, Invoice PDF-to-ERP, 15 n8n Workflows) & interactive ROI calculators | [Live Demos](https://gabhack.github.io/turingtec-agent-studio/) · [Español](https://gabhack.github.io/turingtec-agent-studio/es/) |
+| **[Apify Cloud & FinOps MCP Suite](https://github.com/gabhack/apify-cloud-mcp-suite)** | 3 dual-mode MCP servers for Claude, Cursor & Windsurf (Cloud Cert Intelligence, FinOps Estimator, Indie Publishing SEO Auditor) | [Repo](https://github.com/gabhack/apify-cloud-mcp-suite) · [llms.txt](https://raw.githubusercontent.com/gabhack/apify-cloud-mcp-suite/main/llms.txt) |
+
+---
+
+## Companion Books, Courses & Turnkey B2B Pilots
+- **Live 24/7 WhatsApp & Voice AI Employees (B2B):** [turingagentes.com](https://turingagentes.com/?utm_source=github&utm_medium=profile&utm_campaign=readme)
+- **Self-Hosted Pro Kits & CloudCert Lab Pro ($19.99–$99):** [gabbler407.gumroad.com](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=profile&utm_campaign=readme)
+- **Amazon Kindle & Paperback Certification Series (Kindle Unlimited $0):** [amazon.com/author/gabrieln](https://www.amazon.com/author/gabrieln)
