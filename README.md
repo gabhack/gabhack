@@ -3,7 +3,7 @@
 Building **zero-lock-in AWS FinOps tools, Open-Core AI SaaS starters, MCP servers, and multi-cloud certification simulators**.
 
 <p>
-  <a href="https://gabhack.github.io/cloudcert-lab/"><img src="https://img.shields.io/badge/CloudCert_Lab-2%2C860_Scenarios_(11_Certs)-0284c7?style=for-the-badge" alt="CloudCert Lab" /></a>
+  <a href="https://gabhack.github.io/cloudcert-lab/"><img src="https://img.shields.io/badge/CloudCert_Lab-3%2C700_Scenarios_(14_Certs)-0284c7?style=for-the-badge" alt="CloudCert Lab" /></a>
   <a href="https://gabhack.github.io/aws-cloud-tools/"><img src="https://img.shields.io/badge/AWS_DevTools-39_Free_Calculators-6d28d9?style=for-the-badge" alt="AWS Cloud DevTools" /></a>
   <a href="https://turingagentes.com/?utm_source=github&utm_medium=profile"><img src="https://img.shields.io/badge/Turing_Agentes-Live_B2B_AI_Employees-10b981?style=for-the-badge" alt="Turing Agentes" /></a>
   <a href="https://gabbler407.gumroad.com/?utm_source=github&utm_medium=profile"><img src="https://img.shields.io/badge/Gumroad_Store-Pro_Kits_%2419.99+-f59e0b?style=for-the-badge" alt="Gumroad Store" /></a>
@@ -15,7 +15,7 @@ Building **zero-lock-in AWS FinOps tools, Open-Core AI SaaS starters, MCP server
 
 | Project | What It Solves | Live Demo / Repo |
 | :--- | :--- | :--- |
-| **[CloudCert Lab](https://gabhack.github.io/cloudcert-lab/)** | Free & Pro practice exam simulator for **11 AWS, Azure & GCP 2026–2027 certs** (`DVA-C03`, `AIP-C01`, `AI-103`, `AI-901`, `SAA-C03`, `AIF-C01`, `GCP GenAI Leader`, etc.) | [Simulator](https://gabhack.github.io/cloudcert-lab/) · [Repo](https://github.com/gabhack/cloudcert-lab) · [Pro Vault ($19.99)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true) |
+| **[CloudCert Lab](https://gabhack.github.io/cloudcert-lab/)** | Free & Pro practice exam simulator for **14 CompTIA, Claude AI, AWS, Azure & GCP 2026–2027 certs** (`SY0-801`, `SecAI+`, `CCAR-F`, `DVA-C03`, `AIP-C01`, `AI-103`, `AI-901`, `SAA-C03`, `AIF-C01`, `GCP GenAI Leader`, etc.) | [Simulator](https://gabhack.github.io/cloudcert-lab/) · [Repo](https://github.com/gabhack/cloudcert-lab) · [Pro Vault ($19.99)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true) |
 | **[AWS Cloud & AI DevTools](https://gabhack.github.io/aws-cloud-tools/)** | **39 free browser-only AWS & LLM tools** (with instant search & filters): MCP Server & AI Agent ROI, Serverless vs EC2 TCO, IAM Auditor, Bedrock LLM & RAG, Aurora DSQL, Route 53, SES vs Resend, EFS IA, Glue vs EMR & Terraform FinOps Linter | [All 39 Tools](https://gabhack.github.io/aws-cloud-tools/) · [Repo](https://github.com/gabhack/aws-cloud-tools) |
 | **[AWS & AI FinOps Guard](https://github.com/gabhack/aws-finops-guard)** | Local, zero-credential Python CLI + stdio MCP Server + VS Code Extension detecting EBS, NAT Gateway, EIP, RDS & Bedrock token waste | [Repo](https://github.com/gabhack/aws-finops-guard) · [llms.txt](https://raw.githubusercontent.com/gabhack/aws-finops-guard/main/llms.txt) |
 | **[AWS AI SaaS Terraform Starter](https://github.com/gabhack/aws-ai-saas-terraform-starter)** | Open-Core FastAPI + Amazon Bedrock Converse (`cachePoint` Prompt Caching + Guardrails) + Terraform ECS Fargate ARM64 Graviton + GitHub Actions OIDC + `AGENTS.md` | [Repo](https://github.com/gabhack/aws-ai-saas-terraform-starter) · [AGENTS.md](https://raw.githubusercontent.com/gabhack/aws-ai-saas-terraform-starter/main/AGENTS.md) |
