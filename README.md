@@ -1,14 +1,20 @@
 # Gabriel Niño (TuringTec) — AWS Cloud Architecture, FinOps & Production AI Agents
 
-Building **zero-lock-in AWS FinOps tools, Open-Core AI SaaS starters, MCP servers, and multi-cloud certification simulators**.
+Building **zero-lock-in AWS FinOps tools, Open-Core AI SaaS starters, MCP servers, B2B AI employees, and multi-cloud certification simulators** — plus **42 technical editions on Amazon KDP**.
 
 <p>
-  <a href="https://gabrielnino.com/"><img src="https://img.shields.io/badge/Gabriel_Niño-40_Cloud_%26_AI_Guides-0f172a?style=for-the-badge" alt="gabrielnino.com" /></a>
-  <a href="https://gabhack.github.io/cloudcert-lab/"><img src="https://img.shields.io/badge/CloudCert_Lab-4%2C220_Scenarios_(16_Certs)-0284c7?style=for-the-badge" alt="CloudCert Lab" /></a>
-  <a href="https://gabhack.github.io/aws-cloud-tools/"><img src="https://img.shields.io/badge/AWS_DevTools-90_Free_Calculators-6d28d9?style=for-the-badge" alt="AWS Cloud DevTools" /></a>
+  <a href="https://gabrielnino.com/free-kit/"><img src="https://img.shields.io/badge/FREE_2027_PDF_KIT-48_Exam_Hacks_%2B_FinOps-dc2626?style=for-the-badge" alt="Free 2027 48-Hack PDF Kit" /></a>
+  <a href="https://gabrielnino.com/"><img src="https://img.shields.io/badge/Gabriel_Niño-42_KDP_Books_%26_Blog-0f172a?style=for-the-badge" alt="gabrielnino.com" /></a>
+  <a href="https://gabrielnino.com/cloudcert-lab/"><img src="https://img.shields.io/badge/CloudCert_Lab-4%2C220_Scenarios_(16_Certs)-0284c7?style=for-the-badge" alt="CloudCert Lab" /></a>
+  <a href="https://gabrielnino.com/aws-cloud-tools/"><img src="https://img.shields.io/badge/AWS_DevTools-100_Free_Calculators-6d28d9?style=for-the-badge" alt="AWS Cloud DevTools" /></a>
   <a href="https://turingagentes.com/?utm_source=github&utm_medium=profile"><img src="https://img.shields.io/badge/Turing_Agentes-Live_B2B_AI_Employees-10b981?style=for-the-badge" alt="Turing Agentes" /></a>
   <a href="https://gabbler407.gumroad.com/?utm_source=github&utm_medium=profile"><img src="https://img.shields.io/badge/Gumroad_Store-Pro_Kits_%2419.99+-f59e0b?style=for-the-badge" alt="Gumroad Store" /></a>
 </p>
+
+> **Holiday Amazon KDP Deals & Free 2027 Playbook:**
+> - **FREE 48h Kindle Promo (Dec 25–26, 2026 — `$0.00`):** [AWS Certified AI Practitioner (AIF-C01) Practice Tests](https://www.amazon.com/dp/B0HQXNM3VY)
+> - **New Year Kindle Countdown Deal (Jan 10–16, 2027 — from `$0.99`):** [AWS Solutions Architect Associate (SAA-C03) Practice Tests](https://www.amazon.com/dp/B0HRVB8PZ3)
+> - **Free 2027 PDF Download (Zero Credit Card):** [48 Multi-Cloud Exam Hacks + 7 AWS/LLM FinOps Cost Fixes](https://gabrielnino.com/free-kit/)
 
 ---
 
@@ -16,18 +22,18 @@ Building **zero-lock-in AWS FinOps tools, Open-Core AI SaaS starters, MCP server
 
 | Project | What It Solves | Live Demo / Repo |
 | :--- | :--- | :--- |
-| **[CloudCert Lab](https://gabhack.github.io/cloudcert-lab/)** | Free & Pro practice exam simulator for **16 CompTIA, Claude AI, AWS, Azure & GCP 2026–2027 certs** (`SAP-C03`, `AI-300`, `SY0-801`, `SecAI+`, `CCAR-F`, `DVA-C03`, `AIP-C01`, `AI-103`, `AI-901`, `SAA-C03`, `AIF-C01`, `GCP GenAI Leader`, etc.) | [Simulator](https://gabhack.github.io/cloudcert-lab/) · [Repo](https://github.com/gabhack/cloudcert-lab) · [Pro Vault ($19.99)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true) |
-| **[AWS Cloud & AI DevTools](https://gabhack.github.io/aws-cloud-tools/)** | **100 free browser-only AWS & LLM tools** (with instant search & filters): Pinecone vs Qdrant vs pgvector, Lightsail vs EC2 vs Hetzner vs DO, Vercel vs Cloudflare vs Amplify, Dec 2026 LLM API Rates & Terraform FinOps Linter | [All 90 Tools](https://gabhack.github.io/aws-cloud-tools/) · [Repo](https://github.com/gabhack/aws-cloud-tools) |
-| **[AWS & AI FinOps Guard](https://github.com/gabhack/aws-finops-guard)** | Local, zero-credential Python CLI + stdio MCP Server + VS Code Extension detecting EBS, NAT Gateway, EIP, RDS & Bedrock token waste | [Repo](https://github.com/gabhack/aws-finops-guard) · [llms.txt](https://raw.githubusercontent.com/gabhack/aws-finops-guard/main/llms.txt) |
-| **[AWS AI SaaS Terraform Starter](https://github.com/gabhack/aws-ai-saas-terraform-starter)** | Open-Core FastAPI + Amazon Bedrock Converse (`cachePoint` Prompt Caching + Guardrails) + Terraform ECS Fargate ARM64 Graviton + GitHub Actions OIDC + `AGENTS.md` | [Repo](https://github.com/gabhack/aws-ai-saas-terraform-starter) · [AGENTS.md](https://raw.githubusercontent.com/gabhack/aws-ai-saas-terraform-starter/main/AGENTS.md) |
+| **[CloudCert Lab](https://gabrielnino.com/cloudcert-lab/)** | Free & Pro practice exam simulator for **16 CompTIA, Claude AI, AWS, Azure & GCP 2026–2027 certs** (`SAP-C03`, `AI-300`, `SY0-801`, `SecAI+`, `CCAR-F`, `DVA-C03`, `AIP-C01`, `AI-103`, `AI-901`, `SAA-C03`, `AIF-C01`, `GCP GenAI Leader`, etc.) | [Simulator](https://gabrielnino.com/cloudcert-lab/) · [Repo](https://github.com/gabhack/cloudcert-lab) · [Pro Vault ($19.99)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&utm_source=github&utm_medium=profile&utm_campaign=pro_vault_2027) |
+| **[AWS Cloud & AI DevTools](https://gabrielnino.com/aws-cloud-tools/)** | **100 free browser-only AWS, GPU & LLM FinOps calculators** (zero signup): Kafka/MSK/Redpanda, ClickHouse/Snowflake, H100/B200 GPU, Render/ECS, Dec 2026 LLM API Rates & Terraform FinOps Linter | [All 100 Tools](https://gabrielnino.com/aws-cloud-tools/) · [Repo](https://github.com/gabhack/aws-cloud-tools) |
+| **[AWS & AI FinOps Guard (`v1.1.0`)](https://github.com/gabhack/aws-finops-guard)** | Local, zero-credential Python CLI + stdio MCP Server + **GitHub Action PR Cost Gate** + **VS Code/Cursor `.vsix`** detecting EBS, NAT Gateway, EIP, RDS & Bedrock token waste | [Repo](https://github.com/gabhack/aws-finops-guard) · [Release v1.1.0 + `.vsix`](https://github.com/gabhack/aws-finops-guard/releases/tag/v1.1.0) |
+| **[AWS AI SaaS Terraform Starter (`v1.1.0`)](https://github.com/gabhack/aws-ai-saas-terraform-starter)** | Open-Core FastAPI + Amazon Bedrock Converse (`cachePoint` Prompt Caching + Guardrails) + Terraform ECS Fargate ARM64 Graviton + GitHub Actions OIDC + `AGENTS.md` | [Repo](https://github.com/gabhack/aws-ai-saas-terraform-starter) · [Release v1.1.0](https://github.com/gabhack/aws-ai-saas-terraform-starter/releases/tag/v1.1.0) |
 | **[TuringTec Agent Studio](https://gabhack.github.io/turingtec-agent-studio/)** | Bilingual (EN + ES) B2B AI Agent sandboxes (Clinic WhatsApp Receptionist, Hardware RFQ Quoter, Invoice PDF-to-ERP, 15 n8n Workflows) & interactive ROI calculators | [Live Demos](https://gabhack.github.io/turingtec-agent-studio/) · [Español](https://gabhack.github.io/turingtec-agent-studio/es/) |
-| **[Apify Cloud & FinOps MCP Suite](https://github.com/gabhack/apify-cloud-mcp-suite)** | 3 dual-mode MCP servers for Claude, Cursor & Windsurf (Cloud Cert Intelligence, FinOps Estimator, Indie Publishing SEO Auditor) | [Repo](https://github.com/gabhack/apify-cloud-mcp-suite) · [llms.txt](https://raw.githubusercontent.com/gabhack/apify-cloud-mcp-suite/main/llms.txt) |
+| **[Apify Cloud & FinOps MCP Suite (`v1.2.0`)](https://github.com/gabhack/apify-cloud-mcp-suite)** | 3 dual-mode MCP servers for Claude, Cursor & Windsurf (Cloud Cert Intelligence, FinOps Estimator, Indie Publishing SEO Auditor) | [Repo](https://github.com/gabhack/apify-cloud-mcp-suite) · [Release v1.2.0](https://github.com/gabhack/apify-cloud-mcp-suite/releases/tag/v1.2.0) |
 
 ---
 
-## Companion Books, Technical Blog & Turnkey B2B Pilots
-- **Personal Hub & 40 Technical Cloud/AI Articles (EN + ES):** [gabrielnino.com](https://gabrielnino.com/) · [RSS Feed](https://gabrielnino.com/rss.xml) · [Books Catalog](https://gabrielnino.com/libros/)
-- **Live 24/7 WhatsApp & Voice AI Employees (B2B):** [turingagentes.com](https://turingagentes.com/?utm_source=github&utm_medium=profile&utm_campaign=readme) · [Blog & Technical Guides (ES)](https://turingagentes.com/blog)
-- **Self-Hosted Pro Kits & CloudCert Lab Pro ($19.99–$99):** [gabbler407.gumroad.com](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=profile&utm_campaign=readme)
-- **Amazon Kindle & Paperback Certification Series (Kindle Unlimited $0):** [amazon.com/author/gabrieln](https://www.amazon.com/author/gabrieln)
-- **Hands-On Engineering Handbook — Building Production MCP Servers & Self-Hosted AI Agents (Python & n8n):** [amazon.com/dp/B0HTKF39YF](https://www.amazon.com/dp/B0HTKF39YF) (`$2.99` · Free on Kindle Unlimited)
+## Bestselling Books (Paperback, Hardcover & Kindle Unlimited `$0`) & B2B AI Employees
+- **Hands-On Engineering Handbook — Building Production MCP Servers & Self-Hosted AI Agents (Python & n8n):** [Paperback (`$14.99`)](https://www.amazon.com/dp/B0HVHRX4YP) · [Kindle (`$4.99` / KU `$0`)](https://www.amazon.com/dp/B0HTKF39YF)
+- **Bestseller Paperback (ES) — Paquete 2 en 1 AWS CLF-C02 + AIF-C01 (600 Preguntas):** [Paperback](https://www.amazon.com/dp/B0HQH4BR1S) · [Kindle](https://www.amazon.com/dp/B0HQ8PYSMF)
+- **All 42 Editions on Amazon (AWS, Azure, GCP, Claude & Security):** [amazon.com/author/gabrieln](https://www.amazon.com/author/gabrieln) · [Catalog on gabrielnino.com/libros/](https://gabrielnino.com/libros/)
+- **Live 24/7 WhatsApp & Voice AI Employees for Clinics & SMBs (B2B):** [turingagentes.com](https://turingagentes.com/?utm_source=github&utm_medium=profile&utm_campaign=readme) · [Blog (ES)](https://turingagentes.com/blog)
+- **Self-Hosted Pro Kits & CloudCert Lab Pro (`$19.99`–`$99` One-Time):** [gabbler407.gumroad.com](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=profile&utm_campaign=readme)
